@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title desc">
+  <title id="title">1688.ie 旺铺计划</title><desc id="desc">A warm storefront sign with a simple storefront outline.</desc>
+  <rect width="1200" height="320" rx="24" fill="#f7f1e7"/><circle cx="1040" cy="20" r="210" fill="#eadcc4" opacity=".65"/>
+  <text x="64" y="110" fill="#251f1b" font-family="system-ui,sans-serif" font-size="43" font-weight="750">1688.ie 旺铺计划</text><text x="66" y="151" fill="#66574d" font-family="system-ui,sans-serif" font-size="19">让爱尔兰小生意拥有自己的线上门面</text>
+  <rect x="65" y="192" width="345" height="58" rx="29" fill="#b42532"/><text x="98" y="229" fill="#fffaf2" font-family="system-ui,sans-serif" font-size="17" font-weight="650">网站 · 会员 · 获客</text>
+  <path d="M758 119h332l-24-54H782Z" fill="#b42532"/><path d="M780 119v128h290V119" fill="#fffaf2" stroke="#cfbda3" stroke-width="3"/>
+  <path d="M780 119h290v43H780Z" fill="#d8ba7b"/><path d="M817 162v85m72-85v85m72-85v85" stroke="#d6c6ad" stroke-width="3"/>
+  <rect x="970" y="184" width="68" height="63" fill="#f0e4ce"/><path d="M975 221h58" stroke="#b42532" stroke-width="4"/>
+</svg>
